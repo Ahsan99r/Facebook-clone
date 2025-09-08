@@ -1,0 +1,133 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #e9ebee;
+  /* display: flex; */
+  justify-content: center;
+  padding: 30px;
+  margin: 25%;
+}
+
+.post-card {
+  background: #fff;
+  width: 600px;
+  border-radius: 6px;
+  padding: 15px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+/* Header */
+.post-header {
+  display: flex;
+  align-items: center;
+  margin-bottom: 10px;
+}
+.profile-pic {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  margin-right: 10px;
+}
+.user-name {
+  margin: 0;
+  font-size: 16px;
+  font-weight: bold;
+}
+.post-date {
+  font-size: 12px;
+  color: #666;
+}
+
+/* Post Content */
+.post-title {
+  margin: 10px 0 5px;
+  font-size: 18px;
+}
+.post-text {
+  margin: 0 0 10px;
+  font-size: 14px;
+}
+.post-img {
+  width: 100%;
+  border-radius: 6px;
+  margin: 10px 0;
+}
+
+/* Insights */
+.insights {
+  display: flex;
+  justify-content: space-between;
+  margin: 10px 0;
+}
+.insights a {
+  color: #1877f2;
+  font-size: 14px;
+  text-decoration: none;
+}
+.boost-btn {
+  background: #1877f2;
+  color: #fff;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+/* Reactions */
+.reactions {
+  display: flex;
+  justify-content: space-between;
+  color: #666;
+  font-size: 14px;
+  margin: 10px 0;
+}
+.likes span {
+  margin-right: 5px;
+}
+
+/* Actions */
+.actions {
+  display: flex;
+  justify-content: space-around;
+  margin: 10px 0;
+}
+.actions button {
+  flex: 1;
+  border: none;
+  background: none;
+  padding: 10px 0;
+  cursor: pointer;
+  font-size: 14px;
+  color: #555;
+}
+.actions button:hover {
+  background: #f0f2f5;
+  border-radius: 4px;
+}
+
+/* Comment Box */
+.comment-box {
+  display: flex;
+  align-items: center;
+  margin-top: 10px;
+}
+.profile-pic-small {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  margin-right: 8px;
+}
+.comment-box input {
+  flex: 1;
+  border: none;
+  background: #f0f2f5;
+  padding: 8px 12px;
+  border-radius: 20px;
+}
+.comment-box input:focus {
+  outline: none;
+}
+
+
+/* <second-page> */
+
+
